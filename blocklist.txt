@@ -1,0 +1,14 @@
+! Title: MACM Personal Blocklist
+! Description: Manually maintained advertising and tracking domains
+! Homepage: https://macm.dev
+
+! Advertising websites
+||ads.example.com^
+||example-ad-network.com^
+
+! Tracking websites
+||tracking.example.com^
+
+! Manually blocked websites
+||example.com^
+||1xlite-15988.pro^
