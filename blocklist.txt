@@ -12,3 +12,4 @@
 ! Manually blocked websites
 ||example.com^
 ||1xlite-15988.pro^
+/(^|\.)1xlite-[^.]*\.pro$/
